@@ -1,0 +1,84 @@
+{
+  "valid_booking": {
+    "firstname": "Jane",
+    "lastname": "Doe",
+    "totalprice": 450,
+    "depositpaid": true,
+    "bookingdates": {
+      "checkin": "2019-01-01",
+      "checkout": "2019-01-11"
+    },
+    "additionalneeds": "Breakfast"
+  },
+  "invalid_missing_firstname_required": {
+    "lastname": "Doe",
+    "totalprice": 450,
+    "depositpaid": true,
+    "bookingdates": {
+      "checkin": "2019-01-01",
+      "checkout": "2019-01-11"
+    },
+    "additionalneeds": "Breakfast"
+  },
+  "invalid_missing_lastname_required": {
+    "firstname": "Doe",
+    "totalprice": 450,
+    "depositpaid": true,
+    "bookingdates": {
+      "checkin": "2019-01-01",
+      "checkout": "2019-01-11"
+    },
+    "additionalneeds": "Breakfast"
+  },
+  "invalid_wrong_type": {
+    "firstname": "Jane",
+    "lastname": "Doe",
+    "totalprice": "450",
+    "depositpaid": "true",
+    "bookingdates": {
+      "checkin": "2019-01-01",
+      "checkout": "2019-01-11"
+    },
+    "additionalneeds": "Breakfast"
+  },
+  "invalid_bad_date_format": {
+    "firstname": "Jane",
+    "lastname": "Doe",
+    "totalprice": 450,
+    "depositpaid": true,
+    "bookingdates": {
+      "checkin": "01-01-2019",
+      "checkout": "2019/01/11"
+    },
+    "additionalneeds": "Breakfast"
+  },
+  "invalid_date_logic": {
+    "firstname": "Jane",
+    "lastname": "Doe",
+    "totalprice": 450,
+    "depositpaid": true,
+    "bookingdates": {
+      "checkin": "2019-01-11",
+      "checkout": "2019-01-01"
+    },
+    "additionalneeds": "Breakfast"
+  },
+  "invalid_negative_price": {
+    "firstname": "Jane",
+    "lastname": "Doe",
+    "totalprice": -10,
+    "depositpaid": true,
+    "bookingdates": {
+      "checkin": "2019-01-01",
+      "checkout": "2019-01-11"
+    },
+    "additionalneeds": "Breakfast"
+  },
+  "invalid_missing_bookingdates": {
+    "firstname": "Jane",
+    "lastname": "Doe",
+    "totalprice": 450,
+    "depositpaid": true,
+    "additionalneeds": "Breakfast"
+  }
+}
